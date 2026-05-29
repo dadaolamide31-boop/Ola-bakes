@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Ola's Baking Portfolio — handcrafted treats made to give you a great taste and help you enjoy great meals." />
+    <title>Ola | Baker & Pastry Artist</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;800&family=Lato:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+
+<body>
+
+    <header id="site-header">
+        <div class="container header-inner">
+            <div class="logo">🧁 Ola's Bakery</div>
+
+            <nav class="nav-desktop" aria-label="Main navigation">
+                <a href="#home" class="nav-link">Home</a>
+                <a href="#about" class="nav-link">About</a>
+                <a href="#gallery" class="nav-link">Gallery</a>
+                <a href="#projects" class="nav-link">Signature Bakes</a>
+                <a href="#contact" class="nav-link">Contact</a>
+            </nav>
+
+            <button id="hamburger-btn" class="hamburger" aria-label="Toggle navigation menu" aria-expanded="false"
+                aria-controls="mobile-nav">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+        </div>
+
+        <nav id="mobile-nav" class="nav-mobile" aria-label="Mobile navigation" hidden>
+            <div class="container">
+                <a href="#home" class="nav-link mobile-link">Home</a>
+                <a href="#about" class="nav-link mobile-link">About</a>
+                <a href="#gallery" class="nav-link mobile-link">Gallery</a>
+                <a href="#projects" class="nav-link mobile-link">Signature Bakes</a>
+                <a href="#contact" class="nav-link mobile-link">Contact</a>
+            </div>
+        </nav>
+    </header>
+
+
+    <section id="home" class="hero">
+        <div class="container hero-content">
+            <div class="hero-badge">✨ Baked with Love & Soul</div>
+            <h1 class="hero-title">Hi, I'm Ola</h1>
+            <p class="hero-subtitle">Here to give you a great taste — one delicious bite at a time.</p>
+            <div class="hero-pills">
+                <span class="hero-pill">🍰 Great Taste</span>
+                <span class="hero-pill">🥐 Great Treats</span>
+                <span class="hero-pill">🍽️ Great Meals</span>
+            </div>
+            <a href="#projects" class="hero-cta">See My Bakes 🧁</a>
+        </div>
+    </section>
+
+
+    <section id="about" class="about">
+        <div class="container">
+            <h2 class="section-title">About Me</h2>
+
+            <div class="about-intro">
+                <p>
+                    I'm Ola — a passionate baker who believes food is love made edible. 
+                    My mission is simple: to give you a great taste, help you make great treats, 
+                    and let you enjoy great meals every single day. Every item that leaves my kitchen 
+                    is crafted with the finest ingredients and a whole lot of heart.
+                </p>
+            </div>
+
+            <div class="skills-grid">
+
+                <div class="skill-card">
+                    <div class="skill-icon">🍰</div>
+                    <h3>Great Taste</h3>
+                    <p>Every bite is crafted to delight your taste buds with rich, unforgettable flavours</p>
+                </div>
+
+                <div class="skill-card">
+                    <div class="skill-icon">🥐</div>
+                    <h3>Great Treats</h3>
+                    <p>From croissants to celebration cakes — beautiful pastries made to make moments special</p>
+                </div>
+
+                <div class="skill-card">
+                    <div class="skill-icon">🍽️</div>
+                    <h3>Great Meals</h3>
+                    <p>Enjoy savory pastries and artisan breads that turn any meal into a true experience</p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+
+    <section id="gallery" class="gallery">
+        <div class="container">
+            <h2 class="section-title">From the Kitchen</h2>
+            <p class="section-subtitle">A peek at some of my favourite baking moments and creations</p>
+            <div class="gallery-grid">
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?w=600&q=80" alt="Freshly baked sourdough loaf" loading="lazy" />
+                    <div class="gallery-caption">Sourdough Sunday</div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=600&q=80" alt="Layered chocolate cake" loading="lazy" />
+                    <div class="gallery-caption">Chocolate Dream Cake</div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1555507036-ab1f4038808a?w=600&q=80" alt="Freshly baked croissants" loading="lazy" />
+                    <div class="gallery-caption">Buttery Croissants</div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1499636136210-6f4ee915583e?w=600&q=80" alt="Assorted macarons" loading="lazy" />
+                    <div class="gallery-caption">French Macarons</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <section id="projects" class="projects">
+        <div class="container">
+            <h2 class="section-title">My Signature Bakes</h2>
+            <p class="section-subtitle">
+                These are some of my most-loved creations — each one crafted with the finest ingredients 
+                and a whole lot of heart. Enjoy savory pastries and sweet delights!
+            </p>
+            <div class="projects-grid" id="projects-grid">
+                <!-- Project cards inserted by script.js -->
+            </div>
+        </div>
+    </section>
+
+
+    <footer id="contact">
+        <div class="container footer-inner">
+            <div class="footer-emoji">🧁</div>
+            <h2 class="footer-title">Let's Connect</h2>
+            <p class="footer-tagline">Want to place an order or just say hello? Reach out — I'd love to hear from you!</p>
+
+            <div class="social-links">
+                <a href="#" class="social-btn" aria-label="Instagram">
+                    <span class="social-icon">📸</span>
+                    <span>Instagram</span>
+                </a>
+                <a href="#" class="social-btn" aria-label="WhatsApp">
+                    <span class="social-icon">💬</span>
+                    <span>WhatsApp</span>
+                </a>
+                <a href="mailto:ola@example.com" class="social-btn" aria-label="Email">
+                    <span class="social-icon">✉️</span>
+                    <span>Email</span>
+                </a>
+            </div>
+
+            <p class="footer-copy" id="footer-copy"></p>
+        </div>
+    </footer>
+
+    <script src="assets/js/script.js"></script>
+
+</body>
+
+</html>
